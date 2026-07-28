@@ -23,7 +23,7 @@ I used to write content by hand. Good content takes a long time. I'd spend hours
 
 Alex appeared on Claire Vo's podcast **[How I AI](https://www.youtube.com/watch?v=1_jlukb7gm4)** and walked through his personal AI content system in detail — what he calls his "content machine." He didn't publish any files or frameworks publicly. He just described what he does. I listened to that, used it as the interview to build this, and then constructed every file and workflow you see here by hand.
 
-If you find this useful, the credit goes to him. I just turned his description into a working system.
+If you find this useful, the credit goes to him. I just turned his description into a working system — with some modifications. This isn't a 1:1 replica of what he described. I'd call it 80–90% faithful to his framework, with a few tweaks I made along the way to fit how I actually work.
 
 ---
 

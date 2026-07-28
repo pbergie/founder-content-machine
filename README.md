@@ -10,7 +10,7 @@ I used to write content by hand. Good content takes a long time. I'd spend hours
 
 **This is entirely adapted from Alex Lieberman ([@businessbarista](https://twitter.com/businessbarista)), founder of Morning Brew.**
 
-Alex appeared on a podcast where he walked through his personal AI content system in detail — what he calls his "content machine." He didn't publish any files or frameworks publicly. He just described what he does. I listened to that, used it as the interview to build this, and then constructed every file and workflow you see here by hand.
+Alex appeared on Claire Vo's podcast **[How I AI](https://www.youtube.com/watch?v=1_jlukb7gm4)** and walked through his personal AI content system in detail — what he calls his "content machine." He didn't publish any files or frameworks publicly. He just described what he does. I listened to that, used it as the interview to build this, and then constructed every file and workflow you see here by hand.
 
 If you find this useful, the credit goes to him. I just turned his description into a working system.
 

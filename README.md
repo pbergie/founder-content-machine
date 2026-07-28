@@ -6,6 +6,17 @@ I used to write content by hand. Good content takes a long time. I'd spend hours
 
 ---
 
+## Contents
+
+- [Credit](#credit)
+- [What this is](#what-this-is)
+- [Pipeline overview](#pipeline-overview)
+- [What's in this repo](#whats-in-this-repo)
+- [Is this only for Hermes?](#is-this-only-for-hermes)
+- [Philosophy](#philosophy)
+
+---
+
 ## Credit
 
 **This is entirely adapted from Alex Lieberman ([@businessbarista](https://twitter.com/businessbarista)), founder of Morning Brew.**
